@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <CustomBuild Include="C:\Users\USER\OneDrive - Cambodia Academy of Digital Technology\Documents\Mobile-Development-Y3T1\week9\lib\STARTCODE\build\windows\x64\CMakeFiles\745c35c2843711d670b9694efc962b91\INSTALL_force.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="CMake Rules">
+      <UniqueIdentifier>{01FD9C2B-07DC-3221-B52A-2654DE3B9973}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

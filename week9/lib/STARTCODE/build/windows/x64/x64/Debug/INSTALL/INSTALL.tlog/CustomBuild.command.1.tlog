@@ -1,0 +1,10 @@
+^C:\USERS\USER\ONEDRIVE - CAMBODIA ACADEMY OF DIGITAL TECHNOLOGY\DOCUMENTS\MOBILE-DEVELOPMENT-Y3T1\WEEK9\LIB\STARTCODE\BUILD\WINDOWS\X64\CMAKEFILES\745C35C2843711D670B9694EFC962B91\INSTALL_FORCE.RULE
+setlocal
+cd .
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

@@ -1,0 +1,28 @@
+^C:\USERS\USER\ONEDRIVE - CAMBODIA ACADEMY OF DIGITAL TECHNOLOGY\DOCUMENTS\MOBILE-DEVELOPMENT-Y3T1\WEEK9\LIB\STARTCODE\BUILD\WINDOWS\X64\CMAKEFILES\F8E7B90FFA60781F17D804CE2DC9F883\FLUTTER_WINDOWS.DLL.RULE
+setlocal
+"C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -E env FLUTTER_ROOT=C:\tools\flutter "PROJECT_DIR=C:\Users\USER\OneDrive - Cambodia Academy of Digital Technology\Documents\Mobile-Development-Y3T1\week9\lib\STARTCODE" FLUTTER_ROOT=C:\tools\flutter "FLUTTER_EPHEMERAL_DIR=C:\Users\USER\OneDrive - Cambodia Academy of Digital Technology\Documents\Mobile-Development-Y3T1\week9\lib\STARTCODE\windows\flutter\ephemeral" "PROJECT_DIR=C:\Users\USER\OneDrive - Cambodia Academy of Digital Technology\Documents\Mobile-Development-Y3T1\week9\lib\STARTCODE" "FLUTTER_TARGET=C:\Users\USER\OneDrive - Cambodia Academy of Digital Technology\Documents\Mobile-Development-Y3T1\week9\lib\STARTCODE\.\lib\main.dart" DART_DEFINES=RkxVVFRFUl9CVUlMRF9OQU1FPTEuMC4w,RkxVVFRFUl9CVUlMRF9OVU1CRVI9MQ==,RkxVVFRFUl9WRVJTSU9OPTMuNDcuNw==,RkxVVFRFUl9DSEFOTkVMPVt1c2VyLWJyYW5jaF0=,RkxVVFRFUl9HSVRfVVJMPWh0dHBzOi8vZ2l0aHViLmNvbS9mbHV0dGVyL2ZsdXR0ZXIuZ2l0,RkxVVFRFUl9GUkFNRVdPUktfUkVWSVNJT049YWJhZjljNTIzNw==,RkxVVFRFUl9FTkdJTkVfUkVWSVNJT049ZGViMjg3NDgxZQ==,RkxVVFRFUl9EQVJUX1ZFUlNJT049My4xMy41 DART_OBFUSCATION=false TRACK_WIDGET_CREATION=true TREE_SHAKE_ICONS=false "PACKAGE_CONFIG=C:\Users\USER\OneDrive - Cambodia Academy of Digital Technology\Documents\Mobile-Development-Y3T1\week9\lib\STARTCODE\.dart_tool\package_config.json" C:/tools/flutter/packages/flutter_tools/bin/tool_backend.bat windows-x64 Debug
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^C:\USERS\USER\ONEDRIVE - CAMBODIA ACADEMY OF DIGITAL TECHNOLOGY\DOCUMENTS\MOBILE-DEVELOPMENT-Y3T1\WEEK9\LIB\STARTCODE\BUILD\WINDOWS\X64\CMAKEFILES\9EA3B1D7466C4169F3076488C71E066D\FLUTTER_ASSEMBLE.RULE
+setlocal
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^C:\USERS\USER\ONEDRIVE - CAMBODIA ACADEMY OF DIGITAL TECHNOLOGY\DOCUMENTS\MOBILE-DEVELOPMENT-Y3T1\WEEK9\LIB\STARTCODE\WINDOWS\FLUTTER\CMAKELISTS.TXT
+setlocal
+"C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" "-SC:/Users/USER/OneDrive - Cambodia Academy of Digital Technology/Documents/Mobile-Development-Y3T1/week9/lib/STARTCODE/windows" "-BC:/Users/USER/OneDrive - Cambodia Academy of Digital Technology/Documents/Mobile-Development-Y3T1/week9/lib/STARTCODE/build/windows/x64" --check-stamp-file "C:/Users/USER/OneDrive - Cambodia Academy of Digital Technology/Documents/Mobile-Development-Y3T1/week9/lib/STARTCODE/build/windows/x64/flutter/CMakeFiles/generate.stamp"
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
