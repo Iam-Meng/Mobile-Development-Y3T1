@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
-import 'package:week10/CORRECTION W10/service/expenses_service.dart';
+import 'package:week10/W10-Small-HW/service/expenses_form.dart';
+import 'package:week10/W10-Small-HW/service/expenses_service.dart';
 
 import '../../models/expense.dart';
 
@@ -44,6 +45,17 @@ class _ExpensesScreenState extends State<ExpensesScreen> {
       appBar: AppBar(
         backgroundColor: Colors.blue[700],
         title: const Text('Ronan-The-Best Expenses App'),
+        actions: [
+          IconButton(
+            icon: const Icon(Icons.add),
+            onPressed: () {
+              showModalBottomSheet<void>(
+                context: context,
+                builder: (context) => const ExpensesForm(),
+              );
+            },
+          ),
+        ],
       ),
       body: Padding(
         padding: const EdgeInsets.all(20.0),
