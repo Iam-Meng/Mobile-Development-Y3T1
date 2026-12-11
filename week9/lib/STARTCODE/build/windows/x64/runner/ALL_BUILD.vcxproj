@@ -141,9 +141,9 @@ if %errorlevel% neq 0 goto :VCEnd</Command>
       <ReferenceOutputAssembly>false</ReferenceOutputAssembly>
       <CopyToOutputDirectory>Never</CopyToOutputDirectory>
     </ProjectReference>
-    <ProjectReference Include="C:\Users\USER\OneDrive - Cambodia Academy of Digital Technology\Documents\Mobile-Development-Y3T1\week9\lib\STARTCODE\build\windows\x64\runner\windows.vcxproj">
-      <Project>{819222CF-37E7-3E14-B1F0-157A7B4FB32D}</Project>
-      <Name>windows</Name>
+    <ProjectReference Include="C:\Users\USER\OneDrive - Cambodia Academy of Digital Technology\Documents\Mobile-Development-Y3T1\week9\lib\STARTCODE\build\windows\x64\runner\w9_practice.vcxproj">
+      <Project>{9FF026F9-019C-364E-9E68-F8EEA55135AC}</Project>
+      <Name>w9_practice</Name>
     </ProjectReference>
   </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />

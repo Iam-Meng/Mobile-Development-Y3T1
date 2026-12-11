@@ -1,6 +1,6 @@
 ^C:\USERS\USER\ONEDRIVE - CAMBODIA ACADEMY OF DIGITAL TECHNOLOGY\DOCUMENTS\MOBILE-DEVELOPMENT-Y3T1\WEEK9\LIB\STARTCODE\BUILD\WINDOWS\X64\CMAKEFILES\745C35C2843711D670B9694EFC962B91\GENERATE.STAMP.RULE
 setlocal
-"C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" "-SC:/Users/USER/OneDrive - Cambodia Academy of Digital Technology/Documents/Mobile-Development-Y3T1/week9/lib/STARTCODE/windows" "-BC:/Users/USER/OneDrive - Cambodia Academy of Digital Technology/Documents/Mobile-Development-Y3T1/week9/lib/STARTCODE/build/windows/x64" --check-stamp-list CMakeFiles/generate.stamp.list --vs-solution-file "C:/Users/USER/OneDrive - Cambodia Academy of Digital Technology/Documents/Mobile-Development-Y3T1/week9/lib/STARTCODE/build/windows/x64/windows.sln"
+"C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" "-SC:/Users/USER/OneDrive - Cambodia Academy of Digital Technology/Documents/Mobile-Development-Y3T1/week9/lib/STARTCODE/windows" "-BC:/Users/USER/OneDrive - Cambodia Academy of Digital Technology/Documents/Mobile-Development-Y3T1/week9/lib/STARTCODE/build/windows/x64" --check-stamp-list CMakeFiles/generate.stamp.list --vs-solution-file "C:/Users/USER/OneDrive - Cambodia Academy of Digital Technology/Documents/Mobile-Development-Y3T1/week9/lib/STARTCODE/build/windows/x64/w9_practice.sln"
 if %errorlevel% neq 0 goto :cmEnd
 :cmEnd
 endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
