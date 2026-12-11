@@ -1,35 +1,14 @@
 import 'package:flutter/material.dart';
-import 'package:week10/W10-Small-HW/service/expenses_form.dart';
-import 'package:week10/W10-Small-HW/service/expenses_service.dart';
-
 import '../../models/expense.dart';
 
-class ExpenseCard extends StatelessWidget {
-  const ExpenseCard({super.key, required this.expense});
-
-  final Expense expense;
-
-  @override
-  Widget build(BuildContext context) {
-    return Padding(
-      padding: const EdgeInsets.all(10.0),
-      child: Container(
-        decoration: BoxDecoration(
-          color: Colors.white,
-          borderRadius: BorderRadius.circular(10),
-        ),
-        child: ListTile(
-          title: Text(expense.title),
-          subtitle: Text(expense.amount.toString()),
-          leading: Icon(expense.category.icon),
-        ),
-      ),
-    );
-  }
-}
+import '../../service/expenses_service.dart';
+import 'expenses_form.dart';
+import 'expenses_tile.dart';
 
 class ExpensesScreen extends StatefulWidget {
-  const ExpensesScreen({super.key});
+  ExpensesScreen({super.key, required this.expensesService});
+
+  final ExpensesService expensesService;
 
   @override
   State<ExpensesScreen> createState() {
@@ -38,30 +17,39 @@ class ExpensesScreen extends StatefulWidget {
 }
 
 class _ExpensesScreenState extends State<ExpensesScreen> {
+  void onAddPressed(BuildContext context) async {
+    Expense? newExpense = await showModalBottomSheet<Expense>(
+      isScrollControlled: true,
+      builder: (context) => ExpenseForm(),
+      context: context,
+    );
+
+    if (newExpense != null) {
+      widget.expensesService.addExpense(newExpense);
+
+      setState(() {});
+    }
+  }
+
   @override
   Widget build(BuildContext context) {
     return Scaffold(
       backgroundColor: Colors.blue[100],
       appBar: AppBar(
-        backgroundColor: Colors.blue[700],
-        title: const Text('Ronan-The-Best Expenses App'),
         actions: [
           IconButton(
-            icon: const Icon(Icons.add),
-            onPressed: () {
-              showModalBottomSheet<void>(
-                context: context,
-                builder: (context) => const ExpensesForm(),
-              );
-            },
+            onPressed: () => onAddPressed(context),
+            icon: Icon(Icons.add),
           ),
         ],
+        backgroundColor: Colors.blue[700],
+        title: const Text('Ronan-The-Best Expenses App'),
       ),
       body: Padding(
         padding: const EdgeInsets.all(20.0),
         child: ListView.builder(
-          itemCount: allExpenses.length,
-          itemBuilder: (context, i) => ExpenseCard(expense: allExpenses[i]),
+          itemCount: widget.expensesService.expenses.length,
+          itemBuilder: (context, i) => ExpenseTile(expense: widget.expensesService.expenses[i]),
         ),
       ),
     );
