@@ -8,10 +8,4 @@ class Person {
   int? age;
 }
 
-void main() {
-
-  String discountCode;
-  
-}
-
-
+void main() {}
